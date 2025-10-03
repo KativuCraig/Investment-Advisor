@@ -1,0 +1,27 @@
+<section class="card">
+  <h2>Ask for Business Advice</h2>
+  <form [formGroup]="form" (ngSubmit)="onSubmit()" class="form">
+    <label>Question</label>
+    <textarea formControlName="question" rows="3" placeholder="e.g., I have $500, what business can I start?"></textarea>
+
+    <div class="row">
+      <div>
+        <label>Onboarding ID (optional)</label>
+        <input formControlName="onboarding_id" type="number" placeholder="123" />
+      </div>
+      <div class="actions">
+        <button class="btn-primary" [disabled]="loading || form.invalid">{{ loading ? 'Asking...' : 'Ask' }}</button>
+      </div>
+    </div>
+  </form>
+
+  <div *ngIf="result" class="result">
+    <h3>Advice</h3>
+    <p>{{ result }}</p>
+    <p class="note" *ngIf="note">{{ note }}</p>
+  </div>
+
+  <div *ngIf="domainMessage && !result" class="domain">{{ domainMessage }}</div>
+
+  <div *ngIf="error" class="error">{{ error }}</div>
+</section>
