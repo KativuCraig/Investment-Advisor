@@ -1,0 +1,102 @@
+[
+  {
+    "date": "2025-07-01",
+    "usd_to_zwl": 29,
+    "inflation_rate": 2.1,
+    "events": [
+      "New trade deal signed with neighboring country",
+      "Dry spell affects maize production"
+    ],
+    "trending_industries": [
+      "Borehole drilling",
+      "Transport logistics",
+      "Backup power solutions"
+    ]
+  },
+  {
+    "date": "2025-07-16",
+    "usd_to_zwl": 29,
+    "inflation_rate": 2.3,
+    "events": [
+      "Major supermarket chain expands to rural areas",
+      "ZESA warns of increased load shedding"
+    ],
+    "trending_industries": [
+      "Cattle ranching",
+      "Gold mining",
+      "Backup power solutions"
+    ]
+  },
+  {
+    "date": "2025-07-31",
+    "usd_to_zwl": 28.79,
+    "inflation_rate": 2.5,
+    "events": [
+      "Heavy rains damage road infrastructure",
+      "Fuel prices increase by 7%",
+      "Reserve Bank adjusts policy interest rate"
+    ],
+    "trending_industries": [
+      "Small-scale poultry farming",
+      "Retail grocery",
+      "Water trucking services"
+    ]
+  },
+  {
+    "date": "2025-08-15",
+    "usd_to_zwl": 28.68,
+    "inflation_rate": 2.6,
+    "events": [
+      "Government announces new mining tax incentives",
+      "Dry spell affects maize production"
+    ],
+    "trending_industries": [
+      "ICT services",
+      "Grain milling",
+      "Borehole drilling"
+    ]
+  },
+  {
+    "date": "2025-08-30",
+    "usd_to_zwl": 28.68,
+    "inflation_rate": 2.8,
+    "events": [
+      "Fuel prices increase by 7%",
+      "ZESA warns of increased load shedding"
+    ],
+    "trending_industries": [
+      "Backup power solutions",
+      "Gold mining",
+      "Transport logistics"
+    ]
+  },
+  {
+    "date": "2025-09-14",
+    "usd_to_zwl": 26.80,
+    "inflation_rate": 2.4,
+    "events": [
+      "Heavy rains damage road infrastructure",
+      "New trade deal signed with neighboring country",
+      "ZESA warns of increased load shedding"
+    ],
+    "trending_industries": [
+      "Transport logistics",
+      "Solar energy",
+      "Cattle ranching"
+    ]
+  },
+  {
+    "date": "2025-09-29",
+    "usd_to_zwl": 26.80,
+    "inflation_rate": 2.5,
+    "events": [
+      "Heavy rains damage road infrastructure",
+      "Dry spell affects maize production"
+    ],
+    "trending_industries": [
+      "ICT services",
+      "Transport logistics",
+      "Backup power solutions"
+    ]
+  }
+]

@@ -1,0 +1,141 @@
+[
+  {
+    "date": "2025-07-01",
+    "stocks": [
+      {"symbol": "AFDS", "company_name": "Afdis Distillers Limited", "price": 245.0, "volume": 8500},
+      {"symbol": "ASUN", "company_name": "African Sun Limited", "price": 27.8, "volume": 12000},
+      {"symbol": "ARTD", "company_name": "Amalgamated Regional Trading Holdings", "price": 13.2, "volume": 32000},
+      {"symbol": "ARIS", "company_name": "Ariston Holdings Limited", "price": 4.75, "volume": 0},
+      {"symbol": "AXIA", "company_name": "Axia Corporation Limited", "price": 95.0, "volume": 185000},
+      {"symbol": "BAT", "company_name": "British American Tobacco Zimbabwe", "price": 1250.0, "volume": 2500},
+      {"symbol": "CBZ", "company_name": "CBZ Holdings Limited", "price": 85.5, "volume": 45000},
+      {"symbol": "DAWN", "company_name": "Dawn Properties Limited", "price": 1.8, "volume": 1500000},
+      {"symbol": "DLTA", "company_name": "Delta Corporation Limited", "price": 680.0, "volume": 18000},
+      {"symbol": "ECON", "company_name": "Ecobank Zimbabwe Limited", "price": 12.3, "volume": 28000},
+      {"symbol": "EDGR", "company_name": "Edgars Stores Limited", "price": 22.5, "volume": 18000},
+      {"symbol": "FBC", "company_name": "FBC Holdings Limited", "price": 45.2, "volume": 38000},
+      {"symbol": "FML", "company_name": "First Mutual Holdings Limited", "price": 18.7, "volume": 42000},
+      {"symbol": "GBH", "company_name": "General Beltings Holdings Limited", "price": 3.2, "volume": 95000},
+      {"symbol": "HIPO", "company_name": "Hippo Valley Estates Limited", "price": 420.0, "volume": 8000},
+      {"symbol": "INN", "company_name": "Innscor Africa Limited", "price": 320.0, "volume": 15000},
+      {"symbol": "NMB", "company_name": "NMBZ Holdings Limited", "price": 28.5, "volume": 32000},
+      {"symbol": "NTS", "company_name": "National Tyre Services Limited", "price": 8.9, "volume": 65000},
+      {"symbol": "OKZ", "company_name": "OK Zimbabwe Limited", "price": 35.2, "volume": 28000},
+      {"symbol": "RIO", "company_name": "RioZim Limited", "price": 65.0, "volume": 12000},
+      {"symbol": "SEED", "company_name": "Seed Co International Limited", "price": 75.0, "volume": 15000},
+      {"symbol": "TANG", "company_name": "Tanganda Tea Company Limited", "price": 180.0, "volume": 5000},
+      {"symbol": "TRUW", "company_name": "Truworths Limited", "price": 5.4, "volume": 220000},
+      {"symbol": "WILD", "company_name": "Willdale Limited", "price": 2.1, "volume": 1800000},
+      {"symbol": "ZBFH", "company_name": "ZB Financial Holdings Limited", "price": 32.8, "volume": 35000}
+    ]
+  },
+  {
+    "date": "2025-07-08",
+    "stocks": [
+      {"symbol": "AFDS", "price": 248.5, "volume": 9000},
+      {"symbol": "ASUN", "price": 28.2, "volume": 12500},
+      {"symbol": "ARTD", "price": 13.5, "volume": 34000},
+      {"symbol": "ARIS", "price": 4.78, "volume": 0},
+      {"symbol": "AXIA", "price": 96.5, "volume": 190000},
+      {"symbol": "BAT", "price": 1265.0, "volume": 2300},
+      {"symbol": "CBZ", "price": 86.8, "volume": 48000},
+      {"symbol": "DLTA", "price": 690.0, "volume": 17500}
+    ]
+  },
+  {
+    "date": "2025-07-15",
+    "stocks": [
+      {"symbol": "AFDS", "price": 252.0, "volume": 9500},
+      {"symbol": "ASUN", "price": 28.8, "volume": 13000},
+      {"symbol": "ARTD", "price": 13.8, "volume": 36000},
+      {"symbol": "ARIS", "price": 4.82, "volume": 0},
+      {"symbol": "AXIA", "price": 98.0, "volume": 195000},
+      {"symbol": "BAT", "price": 1280.0, "volume": 2100},
+      {"symbol": "DLTA", "price": 705.0, "volume": 17000}
+    ]
+  },
+  {
+    "date": "2025-07-22",
+    "stocks": [
+      {"symbol": "AFDS", "price": 255.5, "volume": 10000},
+      {"symbol": "ASUN", "price": 29.2, "volume": 13500},
+      {"symbol": "ARTD", "price": 14.0, "volume": 38000},
+      {"symbol": "ARIS", "price": 4.85, "volume": 0},
+      {"symbol": "AXIA", "price": 99.5, "volume": 200000},
+      {"symbol": "BAT", "price": 1300.0, "volume": 2000},
+      {"symbol": "DLTA", "price": 720.0, "volume": 16500}
+    ]
+  },
+  {
+    "date": "2025-07-29",
+    "stocks": [
+      {"symbol": "AFDS", "price": 258.0, "volume": 10500},
+      {"symbol": "ASUN", "price": 29.5, "volume": 14000},
+      {"symbol": "ARTD", "price": 14.2, "volume": 40000},
+      {"symbol": "ARIS", "price": 4.88, "volume": 0},
+      {"symbol": "AXIA", "price": 100.8, "volume": 205000},
+      {"symbol": "BAT", "price": 1320.0, "volume": 1900},
+      {"symbol": "DLTA", "price": 735.0, "volume": 16000}
+    ]
+  },
+  {
+    "date": "2025-08-05",
+    "stocks": [
+      {"symbol": "AFDS", "price": 260.0, "volume": 11000},
+      {"symbol": "ASUN", "price": 29.8, "volume": 14500},
+      {"symbol": "ARTD", "price": 14.4, "volume": 42000},
+      {"symbol": "ARIS", "price": 4.92, "volume": 0},
+      {"symbol": "AXIA", "price": 102.0, "volume": 210000},
+      {"symbol": "BAT", "price": 1340.0, "volume": 1800},
+      {"symbol": "DLTA", "price": 750.0, "volume": 15500}
+    ]
+  },
+  {
+    "date": "2025-08-12",
+    "stocks": [
+      {"symbol": "AFDS", "price": 262.5, "volume": 11500},
+      {"symbol": "ASUN", "price": 30.2, "volume": 15000},
+      {"symbol": "ARTD", "price": 14.6, "volume": 44000},
+      {"symbol": "ARIS", "price": 4.95, "volume": 0},
+      {"symbol": "AXIA", "price": 103.5, "volume": 215000},
+      {"symbol": "BAT", "price": 1360.0, "volume": 1700},
+      {"symbol": "DLTA", "price": 765.0, "volume": 15000}
+    ]
+  },
+  {
+    "date": "2025-08-19",
+    "stocks": [
+      {"symbol": "AFDS", "price": 265.0, "volume": 12000},
+      {"symbol": "ASUN", "price": 30.8, "volume": 15500},
+      {"symbol": "ARTD", "price": 14.8, "volume": 46000},
+      {"symbol": "ARIS", "price": 4.98, "volume": 0},
+      {"symbol": "AXIA", "price": 105.0, "volume": 220000},
+      {"symbol": "BAT", "price": 1380.0, "volume": 1600},
+      {"symbol": "DLTA", "price": 780.0, "volume": 14500}
+    ]
+  },
+  {
+    "date": "2025-08-26",
+    "stocks": [
+      {"symbol": "AFDS", "price": 267.5, "volume": 12500},
+      {"symbol": "ASUN", "price": 31.2, "volume": 16000},
+      {"symbol": "ARTD", "price": 15.0, "volume": 48000},
+      {"symbol": "ARIS", "price": 5.0, "volume": 0},
+      {"symbol": "AXIA", "price": 106.5, "volume": 225000},
+      {"symbol": "BAT", "price": 1400.0, "volume": 1500},
+      {"symbol": "DLTA", "price": 795.0, "volume": 14000}
+    ]
+  },
+  {
+    "date": "2025-09-02",
+    "stocks": [
+      {"symbol": "AFDS", "price": 270.0, "volume": 13000},
+      {"symbol": "ASUN", "price": 31.8, "volume": 16500},
+      {"symbol": "ARTD", "price": 15.2, "volume": 50000},
+      {"symbol": "ARIS", "price": 5.05, "volume": 0},
+      {"symbol": "AXIA", "price": 108.0, "volume": 230000},
+      {"symbol": "BAT", "price": 1420.0, "volume": 1400},
+      {"symbol": "DLTA", "price": 810.0, "volume": 13500}
+    ]
+  }
+]
